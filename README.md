@@ -55,6 +55,16 @@ object in the body).
   main limitation of testing against a stub — always verify writes
   with a follow-up read when possible.
 
+## Collection
+
+The Postman collection with all requests from this repository is
+included: [`jsonplaceholder-patch-delete.postman_collection.json`](jsonplaceholder-patch-delete.postman_collection.json).
+
+To use it:
+1. Open Postman → Collections → Import.
+2. Select the JSON file.
+3. All requests (GET, PATCH, DELETE) are ready to run.
+
 ## Screenshots
 
 -<img width="3440" height="1440" alt="screenshotsdelete-post-request png" src="https://github.com/user-attachments/assets/619c78a8-10df-48a6-ac06-4e7f5460309c" />
