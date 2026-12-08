@@ -57,11 +57,16 @@ object in the body).
 
 ## Screenshots
 
--
--
--
--
--
+-<img width="3440" height="1440" alt="screenshotsdelete-post-request png" src="https://github.com/user-attachments/assets/619c78a8-10df-48a6-ac06-4e7f5460309c" />
+
+-<img width="3440" height="1440" alt="screenshotsdelete-post-response png" src="https://github.com/user-attachments/assets/102137f8-4fb6-4dda-9285-665fc8f078eb" />
+
+-<img width="3440" height="1440" alt="screenshotsget-post-after-delete png" src="https://github.com/user-attachments/assets/bb7dc12e-a201-4fc0-8fd9-4f9278659a97" />
+
+-<img width="3440" height="1440" alt="screenshotspatch-post-request png" src="https://github.com/user-attachments/assets/bd74a3b1-2df1-483c-a139-9e7d0cd44e2b" />
+
+-<img width="3440" height="1440" alt="screenshotspatch-post-title png" src="https://github.com/user-attachments/assets/c855507b-c220-4640-81e3-f3a01e52d70e" />
+
 
 ## License
 
